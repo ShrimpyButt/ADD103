@@ -18,3 +18,10 @@ h2 {
     font-size: x-larger;
     font-family: comic sans ms, sans-serif;
 }
+
+p {
+    color: #e94e07;
+    text-align: center;
+    font-size: large;
+    font-family: comic sans ms, sans-serif;
+}
