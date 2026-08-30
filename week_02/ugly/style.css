@@ -2,6 +2,7 @@
 body {
     font-family: comic sans ms, sans-serif;
     background-color: #1c03fd;
+    background-image: url("background.jpg");
     margin: 0;
     padding: 0;
 }
