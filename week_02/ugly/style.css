@@ -11,3 +11,9 @@ h2 {
     text-align: center;
     margin-top: 20px;
 }
+
+.center {
+    text-align: cneter;
+    font-size: x-larger;
+    font-family: comic sans ms, sans-serif;
+}
