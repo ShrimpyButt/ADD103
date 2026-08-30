@@ -1,13 +1,13 @@
 /* General page styles */
 body {
     font-family: comic sans ms, sans-serif;
-    background-color: #f4f4f4;
+    background-color: #1c03fd;
     margin: 0;
     padding: 0;
 }
 
 h2 {
-    color: #333;
+    color: #b92121;
     text-align: center;
     margin-top: 20px;
 }
