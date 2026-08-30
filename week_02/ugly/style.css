@@ -5,6 +5,7 @@ body {
     background-image: url("background.jpg");
     margin: 0;
     padding: 0;
+    image: url("computer.gif");
 }
 
 h2 {
