@@ -1,17 +1,18 @@
 /* General page styles */
 body {
-    font-family: comic sans ms, sans-serif;
+    font-family: courier new, monospace;
     background-color: #1c03fd;
     background-image: url("background.jpg");
     margin: 0;
     padding: 0;
 }
 
+/* Header styles */
 h1 {
-    color: #10d82a;
+    color: #eeff00;
     text-align: right;
     margin-top: 20px;
-    font-size: 120px;
+    font-size: 170px;
 }
 
 h2 {
@@ -21,12 +22,14 @@ h2 {
     font-size: 120px;
 }
 
+/* Centered text styles */
 .center {
     text-align: center;
     font-size: 75px;
     font-family: comic sans ms, sans-serif;
 }
 
+/* Paragraph styles */
 p {
     color: #e94e07;
     text-align: center;
