@@ -37,3 +37,15 @@ p {
     font-size: 20px;
     font-family: comic sans ms, sans-serif;
 }
+
+/* Blockquote styles */
+blockquote {
+    background-color: rgba(173, 0, 144, 0.486);
+    color: rgb(7, 11, 233);
+    border: 30px solid #e94e07;
+    padding: 15px;
+    margin: 20px;
+    text-align: right;
+    font-size: 20px;
+    font-family: fantasy, sans-serif;
+}
