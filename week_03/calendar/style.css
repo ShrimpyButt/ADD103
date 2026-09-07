@@ -1,0 +1,31 @@
+body {
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Courier New', Courier, monospace;
+    color: darkgrey;
+    font-weight: Bold;
+}
+
+td {
+    color: white;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.empty-day {
+    color: darkgrey;
+    font-weight: Bold;
+    font-size: 20px;
+}
+
+.birthday-image {
+    max-width: 30px;
+    height: auto;
+}
