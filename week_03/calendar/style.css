@@ -37,6 +37,7 @@ th {
     font-weight: Bold;
     font-size: 20px;
 }
+
 /* This is how I keep my cake image from being too big and also how I keep it centered in the cell. */
 .birthday-image {
     max-width: 24px;
@@ -54,4 +55,21 @@ th {
     font-weight: Bold;
     font-size: 28px;
     font-family: 'Courier New', Courier, monospace;
+}
+
+.button-link {
+    padding: 5px 5px;
+    background-color: grey;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button-link:hover {
+    background-color: white;
+    color: black;
+}
+
+.center {
+    text-align: center;
 }
