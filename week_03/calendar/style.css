@@ -21,7 +21,7 @@ td,
 th {
     color: white;
     font-family: 'Courier New', Courier, monospace;
-    border: 1px solid rgb(112, 112, 119);
+    border: 5px solid rgb(112, 112, 119);
     width: 14.28%;
     height: 60px;
     padding: 10px;
@@ -37,7 +37,7 @@ th {
 }
 
 .birthday-image {
-    width: 16px;
+    width: 24px;
     height: auto;
     vertical-align: middle;
 }
