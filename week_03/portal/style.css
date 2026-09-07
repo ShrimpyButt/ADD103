@@ -17,3 +17,7 @@ h3 {
     display: block;
     margin: 20px auto;
 }
+
+.p-center {
+    text-align: center;
+}
