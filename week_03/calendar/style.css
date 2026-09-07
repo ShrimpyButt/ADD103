@@ -1,33 +1,43 @@
 body {
     background-color: black;
-    color: white;
-    font-size: 18px;
-    font-family: 'Courier New', Courier, monospace;
+}
+
+table {
+    width: 90%;
+    margin: 10px auto;
+    border-collapse: collapse;
+    width: 100%;
 }
 
 h1,
 h2,
 h3 {
     font-family: 'Courier New', Courier, monospace;
-    color: darkgrey;
+    color: white;
     font-weight: Bold;
 }
 
-td {
+td,
+th {
     color: white;
     font-family: 'Courier New', Courier, monospace;
-    border: 1px solid orange;
-    min-width: 14.28%;
-    min-height: 20px;
+    border: 1px solid rgb(112, 112, 119);
+    width: 14.28%;
+    height: 60px;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 28px;
 }
 
 .empty-day {
-    color: darkgrey;
+    color: white;
     font-weight: Bold;
     font-size: 20px;
 }
 
 .birthday-image {
-    max-width: 30px;
+    width: 16px;
     height: auto;
+    vertical-align: middle;
 }
