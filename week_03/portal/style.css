@@ -1,6 +1,7 @@
 body {
     background-color: black;
     color: white;
+    font-size: 18px;
 }
 
 h1,
@@ -17,9 +18,19 @@ h3 {
     height: auto;
     display: block;
     margin: 20px auto;
+    border-radius: 10px;
+    border: 6px solid white;
 }
 
 /* This is how I keep the text I want to center in the middle of the page. */
 .center {
     text-align: center;
+}
+
+.button-link {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
 }
