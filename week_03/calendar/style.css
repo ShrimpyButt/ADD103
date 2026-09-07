@@ -15,8 +15,10 @@ h3 {
 
 td {
     color: white;
-    font-size: 18px;
     font-family: 'Courier New', Courier, monospace;
+    border: 1px solid orange;
+    min-width: 14.28%;
+    min-height: 20px;
 }
 
 .empty-day {
