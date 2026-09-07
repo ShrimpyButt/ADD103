@@ -24,7 +24,8 @@ h3 {
 
 /* This is how I keep the text I want to center in the middle of the page. */
 .center {
-    text-align: center;
+    width: 50%;
+    margin: 20px auto;
 }
 
 .button-link {
