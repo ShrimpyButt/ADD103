@@ -11,8 +11,8 @@ h3 {
     font-weight: Bold;
 }
 
-/* This is how I center the images on my page while also making them the wanted size. It also creates the space in-between the other images. */
-.img-center {
+/* This is how I center the images on my page while also making them the wanted size. It also creates the space in-between the other images. This also makes the links look like buttons. */
+.gallery-pic {
     width: 40%;
     height: auto;
     display: block;
