@@ -8,6 +8,7 @@ table {
     border-collapse: collapse;
     width: 100%;
     table-layout: fixed;
+    margin: 20px auto;
 }
 
 h1,
@@ -19,7 +20,7 @@ h3 {
     text-align: center;
 }
 
-/* This is how the table was made with borders and how the table is centered on the page. */
+/* Styles every table cell with a border, padding, and center alignment. It also makes the text white and bold. */
 td,
 th {
     color: white;
@@ -48,7 +49,7 @@ th {
 
 .birthday {
     color: white;
-    background-color: rgb(66, 6, 122);
+    background-color: rgb(89, 8, 165);
 }
 
 .caption {
