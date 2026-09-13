@@ -13,5 +13,5 @@ ul ul {
 }
 
 ol {
-    list-style-type: roman;
+    list-style-type: upper-roman;
 }
