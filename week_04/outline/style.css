@@ -1,17 +1,16 @@
 body {
     background-color: black;
     color: white;
-    line-height: 1.5;
+    line-height: 2;
 }
 
 ul {
     font-weight: bold;
-    font-style: italic;
     list-style-type: none;
 }
 
 ul ul {
-    list-style-type: triangle;
+    list-style-type: square;
 }
 
 ol {
