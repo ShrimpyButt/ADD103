@@ -1,0 +1,16 @@
+body {
+    background-color: black;
+    line-height: 1.5;
+}
+
+ul {
+    font-weight: bold, italic;
+}
+
+ul ul {
+    list-style-type: triangle;
+}
+
+ol {
+    list-style-type: roman;
+}
