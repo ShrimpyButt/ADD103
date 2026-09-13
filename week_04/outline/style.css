@@ -5,7 +5,9 @@ body {
 }
 
 ul {
-    font-weight: bold, italic;
+    font-weight: bold;
+    font-style: italic;
+    list-style-type: none;
 }
 
 ul ul {
