@@ -11,6 +11,7 @@ ul {
     line-height: 2;
 }
 
+/* This is how to style a unordered list that is nested inside another unordered list */
 ul ul {
     list-style-type: square;
     margin: 5px;
@@ -22,6 +23,7 @@ ol {
     padding-left: 50px;
 }
 
+/* This is how I style the main outer list items to be bold and bigger than the rest of the list items. */
 .main_outer {
     font-weight: bold;
     font-size: 20px;
