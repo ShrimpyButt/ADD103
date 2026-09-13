@@ -1,7 +1,6 @@
 body {
     background-color: black;
     color: white;
-    font-weight: bold;
     font-family: 'Courier New';
 }
 
@@ -14,10 +13,16 @@ ul {
 
 ul ul {
     list-style-type: square;
+    margin: 5px;
 }
 
 ol {
     list-style-type: upper-roman;
     margin: 10px;
     padding-left: 50px;
+}
+
+.main_outer {
+    font-weight: bold;
+    font-size: 20px;
 }
