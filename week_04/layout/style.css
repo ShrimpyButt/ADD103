@@ -1,6 +1,6 @@
 :root {
     --primary-bg-color: #000000;
-    --card-color: #c9530f;
+    --card-color: #000000;
     --border-color: #888888;
     --main-header-shadow: #6b6b6b;
     --text-color: #ffffff;
@@ -13,7 +13,7 @@
 .column-card {
     display: inline-block;
     width: 48%;
-    border: 6px solid var(--border-color);
+    border: 3px solid var(--border-color);
     border-radius: 8px;
     background-color: var(--card-color);
 }
@@ -57,7 +57,7 @@ h1 {
 aside {
     float: right;
     width: 48%;
-    border: 6px solid var(--border-color);
+    border: 3px solid var(--border-color);
     border-radius: 8px;
     background-color: var(--card-color);
     padding: 10px;
