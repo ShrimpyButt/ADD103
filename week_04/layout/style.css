@@ -2,7 +2,7 @@
     --primary-bg-color: #000000;
     --card-color: #c9530f;
     --border-color: #888888;
-
+    --main-header-shadow: #6b6b6b;
 }
 
 * {
@@ -14,7 +14,50 @@
     width: 48%;
     border: 6px solid var(--border-color);
     border-radius: 8px;
-    padding: 10px;
-    margin: 1%;
     background-color: var(--card-color);
+}
+
+main {
+    max-width: 900px;
+}
+
+h1 {
+    text-shadow: 2px 2px 4px var(--main-header-shadow);
+}
+
+.tooltip {
+    position: relative;
+    display: inline-block;
+    border-bottom: 1px dashed black;
+    cursor: help;
+}
+
+.tooltip .tooltiptext {
+    visibility: hidden;
+    width: 180px;
+    background-color: var(--card-color);
+    color: #000000;
+    text-align: center;
+    border-radius: 6px;
+    padding: 8px;
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -90px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.tooltip:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+}
+
+aside {
+    float: right;
+    width: 48%;
+    border: 6px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--card-color);
+    padding: 10px;
 }
