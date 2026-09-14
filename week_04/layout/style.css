@@ -1,0 +1,10 @@
+:root {
+    --primary-bg-color: #000000;
+    --card-color: #c9530f;
+    --border-color: #5a5a5a;
+
+}
+
+* {
+    box-sizing: border-box;
+}
