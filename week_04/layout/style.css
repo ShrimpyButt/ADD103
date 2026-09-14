@@ -3,6 +3,7 @@
     --card-color: #c9530f;
     --border-color: #888888;
     --main-header-shadow: #6b6b6b;
+    --text-color: #ffffff;
 }
 
 * {
@@ -36,7 +37,7 @@ h1 {
     visibility: hidden;
     width: 180px;
     background-color: var(--card-color);
-    color: #000000;
+    color: var(--text-color);
     text-align: center;
     border-radius: 6px;
     padding: 8px;
@@ -60,4 +61,9 @@ aside {
     border-radius: 8px;
     background-color: var(--card-color);
     padding: 10px;
+}
+
+body {
+    background-color: var(--primary-bg-color);
+    color: var(--text-color)
 }
