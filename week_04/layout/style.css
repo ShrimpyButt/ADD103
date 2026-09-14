@@ -8,3 +8,8 @@
 * {
     box-sizing: border-box;
 }
+
+.column-card {
+    display: inline-block;
+    width: 48%;
+}
