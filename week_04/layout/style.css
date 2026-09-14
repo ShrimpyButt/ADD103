@@ -25,10 +25,11 @@ main {
 
 h1 {
     text-shadow: 5px 5px 7px var(--main-header-shadow);
+    font-size: 40px;
 }
 
 h2 {
-    text-shadow: 5px 5px 7px var(--main-header-shadow)
+    text-shadow: 5px 5px 7px var(--main-header-shadow);
 }
 
 .tooltip {
