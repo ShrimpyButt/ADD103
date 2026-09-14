@@ -70,6 +70,8 @@ aside {
     border-radius: 8px;
     background-color: var(--card-color);
     padding: 10px;
+    text-align: center;
+    margin-right: -300;
 }
 
 body {
