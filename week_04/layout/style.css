@@ -4,6 +4,7 @@
     --border-color: #888888;
     --main-header-shadow: #838282;
     --text-color: #ffffff;
+    --link_color: #6e6c6c;
 }
 
 * {
@@ -89,4 +90,8 @@ footer {
     margin: 5px;
     text-align: center;
     padding: 10px;
+}
+
+footer a {
+    color: var(--text-color)
 }
