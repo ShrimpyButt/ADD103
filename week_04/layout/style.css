@@ -82,11 +82,12 @@ body {
 }
 
 footer {
-    width: 25%;
+    display: inline-block;
+    width: 48%;
     border: 3px solid var(--border-color);
     border-radius: 8px;
     background-color: var(--card-color);
-    padding: 10px;
+    margin: 5px;
     text-align: center;
-    margin-right: 20px;
+
 }
