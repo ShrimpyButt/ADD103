@@ -1,10 +1,11 @@
+/* The :root allows me to name my colors for special uses and plug in that name instead of hex code*/
 :root {
     --primary-bg-color: #333232;
     --card-color: #361E1E;
     --border-color: #888888;
     --text-shadow: #7c7a7a;
     --text-color: #ffffff;
-    --link_color: #6e6c6c;
+    --link_color: #8f8d8d;
 }
 
 * {
@@ -35,6 +36,7 @@ h2 {
     text-shadow: 3px 2px var(--text-shadow);
 }
 
+/* .tooltip and .tooltiptext results in me being able to create a small popup box that shows extra information*/
 .tooltip {
     position: relative;
     display: inline-block;
@@ -64,6 +66,7 @@ h2 {
     opacity: 1;
 }
 
+/* aside allows me to control/change the side note panel separately from the other cards*/
 aside {
     float: right;
     width: 25%;
