@@ -18,3 +18,7 @@
     margin: 1%;
     background-color: var(--card-color);
 }
+
+body {
+    background-color: red;
+}
