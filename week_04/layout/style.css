@@ -1,9 +1,9 @@
 :root {
-    --primary-bg-color: #ffffff;
-    --card-color: #ebdbdb;
+    --primary-bg-color: #333232;
+    --card-color: #361E1E;
     --border-color: #888888;
     --main-header-shadow: #838282;
-    --text-color: #000000;
+    --text-color: #ffffff;
 }
 
 * {
@@ -79,4 +79,14 @@ body {
     color: var(--text-color);
     font-family: 'Courier New', Courier, monospace;
     font-weight: bold;
+}
+
+footer {
+    width: 25%;
+    border: 3px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--card-color);
+    padding: 10px;
+    text-align: center;
+    margin-right: 20px;
 }
