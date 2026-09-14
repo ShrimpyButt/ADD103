@@ -1,7 +1,7 @@
 :root {
     --primary-bg-color: #000000;
     --card-color: #c9530f;
-    --border-color: #5a5a5a;
+    --border-color: #888888;
 
 }
 
@@ -12,13 +12,9 @@
 .column-card {
     display: inline-block;
     width: 48%;
-    border: 2px solid var(--border-color);
+    border: 6px solid var(--border-color);
     border-radius: 8px;
     padding: 10px;
     margin: 1%;
     background-color: var(--card-color);
-}
-
-body {
-    background-color: red;
 }
