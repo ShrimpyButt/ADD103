@@ -44,6 +44,7 @@ h2 {
     background-color: var(--card-color);
     color: var(--text-color);
     text-align: center;
+    border: 3px dashed var(--border-color);
     border-radius: 6px;
     padding: 8px;
     position: absolute;
