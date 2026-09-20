@@ -4,6 +4,7 @@
     flex-wrap: wrap;
 }
 
+/* This is how the parent container for "card" is styled*/
 .card {
     width: 30%;
     padding: 10px;
@@ -12,6 +13,7 @@
     background-color: gray;
 }
 
+/* This is how the image within the "card" parent container is separately changed from the overall sections*/
 .card img {
     max-width: 100%;
     height: auto;
@@ -32,6 +34,11 @@
     text-align: center;
 }
 
+.footer a {
+    color: grey;
+}
+
+/* How the body of the site gets edited*/
 body {
     font-family: 'Courier New', Courier, monospace;
     color: white;
