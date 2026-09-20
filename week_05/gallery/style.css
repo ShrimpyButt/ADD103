@@ -9,6 +9,7 @@
     padding: 10px;
     border: 2px solid white;
     margin: 10px;
+    background-color: gray;
 }
 
 .card img {
@@ -20,4 +21,8 @@ body {
     font-family: 'Courier New', Courier, monospace;
     color: white;
     background-color: black;
+}
+
+h1 {
+    text-align: center;
 }
