@@ -18,6 +18,15 @@
     border-radius: 8px;
 }
 
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
 body {
     font-family: 'Courier New', Courier, monospace;
     color: white;
