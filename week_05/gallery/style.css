@@ -7,11 +7,17 @@
 .card {
     width: 30%;
     padding: 10px;
-    border: 2px solid black;
+    border: 2px solid white;
     margin: 10px;
 }
 
 .card img {
     max-width: 100%;
     height: auto;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    background-color: black;
 }
