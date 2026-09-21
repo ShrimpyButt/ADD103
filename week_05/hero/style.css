@@ -63,3 +63,14 @@ hero-text p {
     padding: 30px;
     background-color: grey;
 }
+
+.column h2 {
+    margin-top: 0;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background-color: grey;
+    color: white;
+}
