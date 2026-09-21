@@ -69,8 +69,12 @@ body {
 }
 
 footer {
-    padding: 10px;
     text-align: center;
+}
+
+footer p {
+    display: inline-block;
     background-color: grey;
-    color: white;
+    padding: 10px 20px;
+    margin: 0;
 }
