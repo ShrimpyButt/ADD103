@@ -85,6 +85,7 @@ body {
     object-fit: cover;
     display: block;
     margin: 0 auto 20px;
+    box-shadow: 10px 10px 20px rgb(44, 44, 44);
 }
 
 .hitman {
