@@ -5,7 +5,7 @@
 body {
     margin: 0;
     font-family: 'Courier New', Courier, monospace;
-    background-color: black;
+    background-color: rgb(0, 0, 0);
     color: white;
 }
 
@@ -42,6 +42,10 @@ body {
     cursor: pointer;
 }
 
+.hero-text button:hover {
+    background-color: rgb(0, 0, 68);
+}
+
 .hero-img {
     flex-basis: 50%;
 }
@@ -68,6 +72,11 @@ body {
 
 .column h2 {
     margin-top: 0;
+    font-size: 25px;
+}
+
+.column p {
+    font-size: 20px;
 }
 
 .column img {
@@ -80,11 +89,13 @@ body {
 }
 
 .hitman {
-    background-color: rgb(75, 1, 1);
+    background-color: rgb(53, 0, 0);
+    border-radius: 20px;
 }
 
 .deadrising {
-    background-color: rgb(0, 0, 99);
+    background-color: rgb(0, 0, 68);
+    border-radius: 20px;
 }
 
 footer {
