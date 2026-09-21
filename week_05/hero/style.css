@@ -42,7 +42,7 @@ body {
 }
 
 .hero-img {
-    flex-basis: 50%
+    flex-basis: 50%;
 }
 
 .hero-img img {
