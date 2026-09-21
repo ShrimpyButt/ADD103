@@ -84,7 +84,6 @@ body {
     height: auto;
     object-fit: cover;
     display: block;
-    margin-bottom: 20px;
     margin: 0 auto 20px;
 }
 
@@ -107,4 +106,12 @@ footer p {
     background-color: rgb(34, 34, 34);
     padding: 10px 20px;
     margin: 0;
+}
+
+footer a {
+    color: rgb(170, 170, 170);
+}
+
+footer a:hover {
+    color: white;
 }
