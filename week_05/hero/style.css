@@ -2,6 +2,7 @@
     box-sizing: border-box;
 }
 
+/* How the body of the site gets edited*/
 body {
     margin: 0;
     font-family: 'Courier New', Courier, monospace;
@@ -16,6 +17,7 @@ body {
     background-color: rgb(34, 34, 34);
 }
 
+/* This is how the parent container for "hero-text" is styled*/
 .hero-text {
     flex-basis: 50%;
     padding: 50px;
@@ -46,6 +48,7 @@ body {
     background-color: rgb(0, 0, 68);
 }
 
+/* This is how the image within the "hero" parent container is separately changed from the overall sections*/
 .hero-img {
     flex-basis: 50%;
 }
@@ -88,6 +91,7 @@ body {
     box-shadow: 10px 10px 20px rgb(44, 44, 44);
 }
 
+/* This is how I controlled the background of each column separately*/
 .hitman {
     background-color: rgb(53, 0, 0);
     border-radius: 20px;
