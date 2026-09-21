@@ -8,3 +8,10 @@ body {
     background-color: black;
     color: white;
 }
+
+.hero {
+    display: flex;
+    align-items: center;
+    min-height: 500px;
+    background-color: grey;
+}
