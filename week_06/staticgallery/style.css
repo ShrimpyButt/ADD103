@@ -20,3 +20,12 @@
     height: 200px;
     object-fit: cover;
 }
+
+.thumb {
+    cursor: pointer;
+    border: 2px solid #000000;
+}
+
+.thumb:hover {
+    opacity: 1;
+}
