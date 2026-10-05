@@ -23,3 +23,15 @@ header {
     padding: 20px;
     border-radius: 12px;
 }
+
+.hero {
+    background-color: #d9f3f5;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+.hero img {
+    width: 300px;
+    height: auto;
+}
