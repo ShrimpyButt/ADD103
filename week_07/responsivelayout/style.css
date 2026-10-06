@@ -4,6 +4,7 @@
     gap: 15px;
 }
 
+/* This makes sure that mobile viewing is the priority over desktop viewing */
 @media (min-width: 600px) {
     .photo-wall {
         grid-template-columns: repeat(2, 1fr);
