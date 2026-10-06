@@ -9,6 +9,7 @@
     .card {
         flex-direction: row;
         text-align: left;
+        gap: 20px;
     }
 }
 
