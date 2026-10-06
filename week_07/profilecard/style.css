@@ -5,6 +5,7 @@
     align-items: center;
 }
 
+/* This makes sure that mobile viewing is the priority over desktop viewing */
 @media (min-width: 700px) {
     .card {
         flex-direction: row;
@@ -13,6 +14,7 @@
     }
 }
 
+/* This sets the size and cropping of the avatar image */
 .avatar {
     width: 300px;
     height: 300px;
