@@ -75,6 +75,12 @@ header {
     font-size: 30px;
 }
 
+@media (max-width: 600px) {
+    header {
+        width: 100%;
+    }
+}
+
 .hero {
     background-color: #b56bff;
     padding: 10px;
@@ -89,9 +95,21 @@ header {
 }
 
 .hero img {
-    width: 300px;
+    width: 100%;
+    max-width: 300px;
     height: auto;
     border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero img {
+        width: 100%;
+        max-width: 300px;
+    }
 }
 
 p {
