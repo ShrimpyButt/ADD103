@@ -4,6 +4,18 @@
     gap: 15px;
 }
 
+@media (min-width: 600px) {
+    .photo-wall {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .photo-wall {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
 /* This is how I make the photo wall images visually appealing with borders */
 .photo-wall img {
     width: 100%;
