@@ -16,6 +16,12 @@
     }
 }
 
+@media (min-width: 1200px) {
+    .photo-wall {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
 /* This is how I make the photo wall images visually appealing with borders */
 .photo-wall img {
     width: 100%;
