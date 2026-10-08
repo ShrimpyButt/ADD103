@@ -132,3 +132,7 @@ footer a {
     object-fit: contain;
     display: block;
 }
+
+.poster-section {
+    margin-bottom: 40px;
+}
