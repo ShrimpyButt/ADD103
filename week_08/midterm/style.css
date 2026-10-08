@@ -6,7 +6,7 @@ body {
     margin: 0;
     font-family: 'Courier New', Courier, monospace;
     display: grid;
-    grid-template-columns: 100px 1fr;
+    grid-template-columns: 120px 1fr;
     grid-template-rows: 100px auto;
 }
 
@@ -17,7 +17,7 @@ header {
     justify-content: center;
     grid-column: 1;
     grid-row: 1;
-    width: 250px;
+    width: 270px;
 }
 
 nav {
