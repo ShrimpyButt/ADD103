@@ -42,6 +42,10 @@ nav a {
     color: #e7e3e3;
 }
 
+nav a:hover {
+    color: #03f52b;
+}
+
 main {
     grid-column: 2;
     grid-row: 2;
@@ -76,6 +80,10 @@ footer {
     grid-row: 3;
     padding: 20px;
     text-align: center;
+}
+
+footer a:hover {
+    color: #03f52b;
 }
 
 footer a {
