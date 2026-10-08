@@ -9,7 +9,7 @@ body {
     grid-template-columns: 120px 1fr;
     grid-template-rows: 100px auto auto;
     background-color: #000000;
-    color: #e7e3e3;
+    color: #e4e4e4;
     row-gap: 10px;
 }
 
@@ -23,6 +23,7 @@ header {
     width: 500px;
     position: relative;
     z-index: 1;
+    font-size: 30px;
 }
 
 header h1 {
@@ -39,10 +40,12 @@ nav {
     grid-row: 2;
     align-self: start;
     align-items: center;
+    font-size: 25px;
 }
 
 nav a {
-    color: #e7e3e3;
+    color: #e4e4e4;
+    text-decoration: none;
 }
 
 nav a:hover {
@@ -90,7 +93,7 @@ footer a:hover {
 }
 
 footer a {
-    color: #e7e3e3;
+    color: #e4e4e4;
 }
 
 @media (max-width: 768px) {
