@@ -81,4 +81,8 @@ footer {
         flex-direction: row;
         flex-wrap: wrap;
     }
+
+    .hero img {
+        height: 300px;
+    }
 }
