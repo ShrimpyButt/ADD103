@@ -10,6 +10,7 @@ body {
     grid-template-rows: 100px auto auto;
     background-color: #000000;
     color: #e7e3e3;
+    row-gap: 10px;
 }
 
 header {
@@ -19,7 +20,7 @@ header {
     justify-content: flex-start;
     grid-column: 1;
     grid-row: 1;
-    width: 270px;
+    width: 400px;
     position: relative;
     z-index: 1;
     border: 2px solid #e7e3e3;
