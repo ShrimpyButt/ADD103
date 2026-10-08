@@ -8,8 +8,8 @@ body {
     display: grid;
     grid-template-columns: 120px 1fr;
     grid-template-rows: 100px auto auto;
-    background-color: #9b2e2e;
-    color: #030303;
+    background-color: #2e2e2e;
+    color: #e7e3e3;
 }
 
 header {
@@ -36,6 +36,10 @@ nav {
     padding: 20px;
     grid-column: 1;
     grid-row: 2;
+}
+
+nav a {
+    color: #e7e3e3;
 }
 
 main {
@@ -72,6 +76,10 @@ footer {
     grid-row: 3;
     padding: 20px;
     text-align: center;
+}
+
+footer a {
+    color: #e7e3e3;
 }
 
 @media (max-width: 768px) {
