@@ -17,14 +17,16 @@ header {
     justify-content: center;
     grid-column: 1;
     grid-row: 1;
-    width: 100px;
+    width: 200px;
 }
 
 nav {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     gap: 20px;
     padding: 25px;
+    grid-column: 1;
+    grid-row: 2;
 }
 
 .hero {
