@@ -8,8 +8,8 @@ body {
     display: grid;
     grid-template-columns: 120px 1fr;
     grid-template-rows: 100px auto auto;
-    background-color: #1c1c1c;
-    color: #f2eee6;
+    background-color: #9b2e2e;
+    color: #030303;
 }
 
 header {
