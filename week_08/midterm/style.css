@@ -11,13 +11,13 @@ body {
 }
 
 header {
-    padding: 30px;
+    padding: 20px;
     display: flex;
     align-items: center;
     justify-content: center;
     grid-column: 1;
     grid-row: 1;
-    width: 200px;
+    width: 250px;
 }
 
 nav {
