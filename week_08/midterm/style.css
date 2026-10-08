@@ -12,7 +12,12 @@ body {
 
 header {
     padding: 30px;
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    grid-column: 1;
+    grid-row: 1;
+    width: 100px;
 }
 
 nav {
