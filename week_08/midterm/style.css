@@ -23,8 +23,8 @@ header {
 nav {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    padding: 25px;
+    gap: 15px;
+    padding: 20px;
     grid-column: 1;
     grid-row: 2;
 }
