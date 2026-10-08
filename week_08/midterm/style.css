@@ -18,3 +18,11 @@ nav {
     gap: 20px;
     padding: 25px;
 }
+
+.hero {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+}
