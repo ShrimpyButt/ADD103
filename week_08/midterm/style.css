@@ -76,4 +76,9 @@ footer {
     body {
         display: block;
     }
+
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
 }
