@@ -54,7 +54,7 @@ main {
     display: block;
     object-fit: cover;
     height: 450px;
-    object-position: center bottom;
+    object-position: center 100%;
 }
 
 .hero-text {
