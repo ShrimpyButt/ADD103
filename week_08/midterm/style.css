@@ -21,8 +21,21 @@ nav {
 
 .hero {
     display: grid;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: 1fr;
     gap: 20px;
-    align-items: center;
     padding: 20px;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero-text {
+    text-align: center;
+}
+
+.hero-text h2 {
+    margin-top: 0;
 }
