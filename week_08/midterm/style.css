@@ -4,7 +4,7 @@
 
 body {
     margin: 0;
-    font-family: trebuchet ms, sans-serif;
+    font-family: Bebas Neue, sans-serif;
     display: grid;
     grid-template-columns: 120px 1fr;
     grid-template-rows: 100px auto auto;
@@ -113,4 +113,15 @@ footer a {
     nav {
         justify-content: center;
     }
+}
+
+
+
+
+/* Movie Poster Styles */
+
+.poster-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
