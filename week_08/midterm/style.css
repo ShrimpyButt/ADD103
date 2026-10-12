@@ -22,12 +22,16 @@ header {
     width: 500px;
     position: relative;
     z-index: 1;
-    font-size: 30px;
+    font-size: 26px;
 }
 
 header h1 {
     margin: 0;
     flex-shrink: 0;
+}
+
+header h2 {
+    font-size: 20px;
 }
 
 nav {
@@ -36,7 +40,7 @@ nav {
     gap: 15px;
     grid-column: 1;
     grid-row: 2;
-    font-size: 25px;
+    font-size: 20px;
     text-align: center;
     align-items: flex-start;
     padding: 20px;
@@ -127,7 +131,7 @@ footer a {
 .poster-grid {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    gap: 20px;
+    gap: 18px;
 }
 
 .poster img {
@@ -137,9 +141,14 @@ footer a {
     display: block;
 }
 
+.poster img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
 .poster-section {
     margin-bottom: 50px;
-    padding: 10px;
+    padding: 18px;
 }
 
 .horror {
@@ -156,6 +165,18 @@ footer a {
 
 .poster h3 {
     margin: 10px 0 0 0;
-    font-size: 18px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.horror h2 {
+    text-align: center;
+}
+
+.thriller h2 {
+    text-align: center;
+}
+
+.scifi h2 {
     text-align: center;
 }
