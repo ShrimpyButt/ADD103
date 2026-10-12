@@ -148,19 +148,23 @@ footer a {
 
 .poster-section {
     margin-bottom: 50px;
-    padding: 18px;
+    padding: 8px;
+    width: 99%;
 }
 
 .horror {
     background-color: #330000;
+    border: 2px solid #690101;
 }
 
 .thriller {
     background-color: #26364a;
+    border: 2px solid #49678b;
 }
 
 .scifi {
     background-color: #003300;
+    border: 2px solid #015f01;
 }
 
 .poster h3 {
