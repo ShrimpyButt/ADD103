@@ -109,18 +109,32 @@ footer a {
     nav {
         flex-direction: row;
         flex-wrap: wrap;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        padding: 10px;
+        font-size: 18px;
+    }
+
+    header {
+        width: 100%;
+        padding: 15px;
+        font-size: 18px;
+    }
+
+    header h1 {
+        font-size: 28px;
+        white-space: normal;
     }
 
     .hero img {
         height: 300px;
     }
 
-    nav {
-        justify-content: center;
-    }
-
     .poster-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
+        gap: 25px;
     }
 }
 
