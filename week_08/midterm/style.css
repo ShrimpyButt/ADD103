@@ -101,6 +101,7 @@ footer a {
     color: #e4e4e4;
 }
 
+/* Responsive Styles for mobile */
 @media (max-width: 768px) {
     body {
         display: block;
@@ -196,7 +197,7 @@ footer a {
 }
 
 
-
+/* Responsive Styles for mobile */
 @media (max-width: 768px) {
     .poster-grid {
         grid-template-columns: 1fr;
