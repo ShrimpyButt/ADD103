@@ -30,10 +30,6 @@ header h1 {
     flex-shrink: 0;
 }
 
-header h2 {
-    font-size: 20px;
-}
-
 nav {
     display: flex;
     flex-direction: column;
@@ -87,6 +83,7 @@ main {
 
 .hero-text h2 {
     margin-top: 0;
+    font-size: 30px;
 }
 
 footer {
