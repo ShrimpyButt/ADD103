@@ -131,11 +131,6 @@ footer a {
     .hero img {
         height: 300px;
     }
-
-    .poster-grid {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
 }
 
 
@@ -198,4 +193,27 @@ footer a {
 
 .scifi h2 {
     text-align: center;
+}
+
+
+
+@media (max-width: 768px) {
+    .poster-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .poster img {
+        height: 300px;
+    }
+
+    .poster h3 {
+        font-size: 12px;
+    }
+
+    .poster-section {
+        width: 75%;
+        margin-left: auto;
+        margin-right: auto;
+    }
 }
