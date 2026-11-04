@@ -24,8 +24,11 @@
                 1200px" alt="A large colony of Penguins">
 
             <picture>
+                <!-- Mobile crop -->
                 <source media="(max-width: 767px)" srcset="images/penguin_mobile.png">
+                <!-- Desktop crop -->
                 <source media="(min-width: 768px)" srcset="images/penguin_desktop.png">
+                <!-- Fallback -->
                 <img src="images/penguin_desktop.png" alt="A large colony of Penguins">
             </picture>
 
