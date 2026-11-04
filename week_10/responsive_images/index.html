@@ -17,12 +17,6 @@
         <section>
             <h2>Gallery</h2>
 
-            <img src="images/penguin_medium.png" srcset="images/penguin_small.png 480w,
-                images/penguin_medium.png 800w,
-                images/penguin_large.png 1200w" sizes="(max-width: 600px) 480px,
-                (max-width: 900px) 800px,
-                1200px" alt="A large colony of Penguins">
-
             <picture>
                 <!-- Mobile crop -->
                 <source media="(max-width: 767px)" srcset="images/penguin_mobile.png">
@@ -31,6 +25,11 @@
                 <!-- Fallback -->
                 <img src="images/penguin_desktop.png" alt="A large colony of Penguins">
             </picture>
+
+            <img src="images/penguin_medium.png" srcset="images/penguin_small.png 480w,
+            images/penguin_medium.png 800w,
+            images/penguin_large.png 1200w" sizes="(max-width: 600px) 480px,
+            (max-width: 900px) 800px, 1200px" alt="A large colony of Penguins">
 
             <img src="images/coral.png" alt="A colorful coral reef with multiple types of coral.">
             <img src="images/shark.png" alt="A great white shark swimming on the ocean floor.">
