@@ -12,6 +12,19 @@
     <button id="lightSwitch">Turn On</button>
     <p id="lightText">The light is off.</p>
 
+    <script>
+        let isLight = false;
+        const button = document.getElementById("lightSwitch");
+        const text = document.getElementById("lightText");
+        button.addEventListener("click", function () {
+            if (isLight === false) {
+                document.body.style.backgroundColor = "black";
+                text.textContent = "The light is on.";
+                isLight = true;
+            }
+        })
+    </script>
+
 </body>
 
 </html>
