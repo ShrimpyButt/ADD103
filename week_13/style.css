@@ -1,0 +1,10 @@
+:root {
+    --primary-color: #D4C6A5;
+    --secondary-color: #34352D;
+    --accent-color: #722F2F;
+    --accent-color-2: #5B6048;
+    --background-color: #E5D9BE;
+
+    --heading-font: "Special Elite", sans-serif;
+    --body-font: "Roboto", sans-serif;
+}
