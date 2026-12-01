@@ -9,6 +9,17 @@
     --body-font: "Roboto", sans-serif;
 }
 
+body {
+    font-family: var(--body-font);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--heading-font);
+}
+
 .dark-theme {
     background-color: #34352D;
     color: #E5D9BE;
