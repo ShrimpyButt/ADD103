@@ -33,7 +33,7 @@
                 <a class="nav-link" href="critical_thinking.html">Critical Thinking</a>
 
                 <button id="themetoggle" class="btn btn-outline-secondary ms-2" type="button">
-                    light/dark
+                    Light/Dark
                 </button>
             </div>
         </div>
@@ -50,5 +50,12 @@
 
 
 </body>
+
+<script>
+    const themetoggle = document.getElementById("themetoggle");
+    themetoggle.addEventListener("click", function () {
+        document.body.classList.toggle("dark-theme");
+    });
+</script>
 
 </html>
