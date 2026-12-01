@@ -13,3 +13,10 @@
     background-color: #34352D;
     color: #E5D9BE;
 }
+
+.home-grid {
+    display: grid;
+    grid-template-columns;
+    1fr 1fr;
+    gap: 20px;
+}
