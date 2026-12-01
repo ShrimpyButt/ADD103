@@ -8,3 +8,8 @@
     --heading-font: "Special Elite", sans-serif;
     --body-font: "Roboto", sans-serif;
 }
+
+.dark-mode {
+    background-color: #34352D;
+    color: #E5D9BE;
+}
