@@ -18,4 +18,9 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
+    align-items: start;
+}
+
+.hero-image img {
+    width: 100%;
 }
