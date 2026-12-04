@@ -20,6 +20,14 @@ h4 {
     font-family: var(--heading-font);
 }
 
+h2 {
+    font-size: 1.7rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
 .dark-theme {
     background-color: #34352D;
     color: #E5D9BE;
