@@ -37,7 +37,7 @@ h3 {
     color: #E5D9BE;
 }
 
-.home-grid {
+.content-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
@@ -45,11 +45,19 @@ h3 {
 }
 
 @media (max-width: 768px) {
-    .home-grid {
+    .content-grid {
         grid-template-columns: 1fr;
     }
 }
 
 .hero-image img {
     width: 100%;
+}
+
+.zombie-gif img {
+    width: 170px;
+}
+
+.tutorial-image img {
+    width: 100%
 }
