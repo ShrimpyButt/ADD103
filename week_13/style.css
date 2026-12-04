@@ -78,7 +78,7 @@ h3 {
 .hero-image img {
     width: 70%;
     display: block;
-    ;
+    margin: auto;
 }
 
 .zombie-gif img {
@@ -88,6 +88,7 @@ h3 {
 .tutorial-image img {
     display: block;
     width: 70%;
+    margin: auto;
     margin-bottom: 20px;
 }
 
