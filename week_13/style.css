@@ -33,6 +33,10 @@ h3 {
     color: #E5D9BE;
 }
 
+.dark-theme .nav-link {
+    color: #E5D9BE;
+}
+
 .home-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
